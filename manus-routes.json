@@ -1,0 +1,48 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Home"
+    },
+    {
+      "path": "/toolkits",
+      "title": "Toolkits"
+    },
+    {
+      "path": "/services",
+      "title": "Services"
+    },
+    {
+      "path": "/about",
+      "title": "About"
+    },
+    {
+      "path": "/testimonials",
+      "title": "Testimonials"
+    },
+    {
+      "path": "/contact",
+      "title": "Contact"
+    },
+    {
+      "path": "/employee-onboarding-kit",
+      "title": "Employee Onboarding Kit"
+    },
+    {
+      "path": "/terms",
+      "title": "Terms & Conditions"
+    },
+    {
+      "path": "/refund-policy",
+      "title": "Refund Policy"
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy Policy"
+    },
+    {
+      "path": "/accessibility",
+      "title": "Accessibility Statement"
+    }
+  ]
+}
